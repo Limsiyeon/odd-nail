@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>오드네일 · ODD NAIL</title>
+<style>
+/*
+  Design study (own-look):
+  1. Dark charcoal velvet jewelry tray (deep matte charcoal surface, thin brushed-silver dividers, wine-burgundy satin ribbon accent)
+  2. Frosted glass apothecary shelf (cool translucent gray panels, engraved serif labels)
+  3. Pressed botanical lookbook sheet (charcoal cotton board, high-contrast studio photography, restrained burgundy index marks)
+  Chosen direction: Charcoal velvet tray & lookbook board — matches @odd._.nail's charcoal/gray mood, deep burgundy point color, and minimal vintage nail atelier identity.
+  Ground: #1A1A1C matte charcoal; Ink: #EAE7E2 warm off-white; Secondary: #A8A39D warm silver-gray; Point: #7E2234 / #A43B4E deep burgundy.
+*/
+
+@font-face {
+  font-family: "Noto Sans KR Local";
+  src: url("noto-sans-kr.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #1A1A1C;
+  --surface: #232326;
+  --surface-2: #2A2A2E;
+  --line: rgba(234, 231, 226, 0.14);
+  --line-strong: rgba(234, 231, 226, 0.24);
+  --ink: #EAE7E2;
+  --ink-muted: #ABA6A0;
+  --ink-faint: #7E7A75;
+  --burgundy: #7E2234;
+  --burgundy-hi: #B2465B;
+  --burgundy-soft: rgba(126, 34, 52, 0.22);
+  --font-display: "Noto Sans KR Local", "Noto Sans KR", "Pretendard", sans-serif;
+  --font-serif: "Noto Sans KR Local", "Noto Sans KR", "Pretendard", sans-serif;
+  --font-body: "Noto Sans KR Local", "Noto Sans KR", "Pretendard", sans-serif;
+  --max-w: 520px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: calc(56px + env(safe-area-inset-bottom));
+}
+
+.page {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  border-left: 1px solid rgba(234, 231, 226, 0.06);
+  border-right: 1px solid rgba(234, 231, 226, 0.06);
+  min-height: 100dvh;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  padding: 20px 20px 28px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+
+.brand-mark {
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.16em;
+  color: var(--ink);
+}
+
+.handle {
+  font-size: 13px;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.hero-frame {
+  position: relative;
+  border: 1px solid var(--line-strong);
+  padding: 8px;
+  background: var(--surface);
+  margin-bottom: 22px;
+}
+
+.hero-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+
+.hero-frame::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: 72px;
+  height: 2px;
+  background: var(--burgundy-hi);
+}
+
+.hero-title {
+  margin: 0 0 8px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.38;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.hero-sub {
+  margin: 0 0 18px;
+  font-size: 14.5px;
+  color: var(--ink-muted);
+  line-height: 1.62;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-bottom: 22px;
+}
+
+.hero-meta strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.cta-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 12px 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.btn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.btn:active {
+  transform: scale(0.985);
+}
+
+.btn-primary {
+  background: var(--burgundy);
+  border-color: var(--burgundy-hi);
+  color: #F6F3EE;
+}
+
+.btn-primary:hover {
+  background: #8D293D;
+}
+
+.btn-ghost {
+  background: var(--surface);
+}
+
+.btn-ghost:hover {
+  background: var(--surface-2);
+}
+
+/* Quick Jump Bar */
+.jump-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: rgba(26, 26, 28, 0.94);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.jump-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  text-decoration: none;
+  border-right: 1px solid rgba(234, 231, 226, 0.06);
+}
+
+.jump-nav a:last-child {
+  border-right: none;
+}
+
+.jump-nav a:active,
+.jump-nav a:hover {
+  color: var(--ink);
+  background: rgba(126, 34, 52, 0.18);
+}
+
+/* Sections */
+.section {
+  padding: 36px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.section-note {
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+/* Menu List */
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 15px 2px;
+  border-bottom: 1px solid var(--line);
+}
+
+.menu-name {
+  font-size: 15px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.menu-desc {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-top: 3px;
+  font-weight: 400;
+}
+
+.menu-price {
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.menu-price.ask {
+  font-size: 13px;
+  color: var(--burgundy-hi);
+}
+
+.sub-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.gallery-card {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 4px;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.gallery-card figcaption {
+  padding: 6px 2px 2px;
+  font-size: 11px;
+  color: var(--ink-muted);
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.cta-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.cta-row-3 .btn-full {
+  grid-column: 1 / -1;
+}
+
+/* Reviews */
+.rating-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+
+.rating-score {
+  font-family: var(--font-body);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.rating-detail {
+  text-align: right;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.rating-detail strong {
+  display: block;
+  font-size: 15px;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+/* Review Quote Cards */
+.quote-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quote-card {
+  margin: 0;
+  padding: 16px 16px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.quote-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.quote-author {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.quote-badge {
+  font-size: 11.5px;
+  color: var(--burgundy-hi);
+  letter-spacing: -0.01em;
+}
+
+.quote-text {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #DFDBD5;
+  line-height: 1.62;
+  letter-spacing: -0.01em;
+}
+
+.quote-meta {
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+/* Operating Calendar */
+.cal-box {
+  margin-bottom: 18px;
+  padding: 16px 14px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.cal-month {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.cal-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.cal-nav button {
+  min-width: 36px;
+  min-height: 36px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.cal-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.cal-dot.closed { background: var(--burgundy-hi); }
+.cal-dot.weekend { background: #CFCAC2; }
+.cal-dot.weekday { background: rgba(234, 231, 226, 0.25); }
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+
+.cal-dow {
+  font-size: 11.5px;
+  color: var(--ink-faint);
+  padding: 4px 0 6px;
+}
+
+.cal-dow.tue {
+  color: var(--burgundy-hi);
+  font-weight: 600;
+}
+
+.cal-dow.wk {
+  color: #CFCAC2;
+}
+
+.cal-cell {
+  min-height: 46px;
+  padding: 5px 2px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  border: 1px solid transparent;
+  background: rgba(234, 231, 226, 0.025);
+}
+
+.cal-cell.empty {
+  background: transparent;
+}
+
+.cal-cell .cal-num {
+  font-size: 13px;
+  line-height: 1.25;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.cal-cell .cal-tag {
+  margin-top: 2px;
+  font-size: 10px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.cal-cell.closed {
+  background: var(--burgundy-soft);
+  border-color: rgba(178, 70, 91, 0.42);
+}
+
+.cal-cell.closed .cal-num,
+.cal-cell.closed .cal-tag {
+  color: #E38B9B;
+  font-weight: 500;
+}
+
+.cal-cell.weekend {
+  background: rgba(234, 231, 226, 0.06);
+  border-color: rgba(234, 231, 226, 0.16);
+}
+
+.cal-cell.weekend .cal-tag {
+  color: #DAD5CE;
+}
+
+.cal-cell.today .cal-num {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+
+.review-source {
+  margin-top: 18px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.link-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 13.5px;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--burgundy-hi);
+  padding-bottom: 2px;
+}
+
+/* Hours & Events */
+.info-table {
+  border-top: 1px solid var(--line);
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 12px;
+  padding: 14px 2px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14.5px;
+}
+
+.info-key {
+  color: var(--ink-muted);
+}
+
+.info-val {
+  color: var(--ink);
+}
+
+.closed-tag {
+  color: var(--burgundy-hi);
+  font-weight: 600;
+}
+
+.event-card {
+  margin-top: 20px;
+  padding: 18px;
+  background: var(--burgundy-soft);
+  border: 1px solid rgba(178, 70, 91, 0.45);
+}
+
+.event-title {
+  margin: 0 0 6px;
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.event-body {
+  margin: 0;
+  font-size: 14px;
+  color: #E3DDD7;
+  line-height: 1.65;
+}
+
+/* Map & Location */
+.map-wrap {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.map-wrap iframe {
+  display: block;
+  width: 100%;
+  height: 240px;
+  border: 0;
+  filter: saturate(0.75) contrast(1.04);
+}
+
+.addr-box {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+
+.addr-main {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.addr-tip {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.map-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.util-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Footer */
+.footer {
+  padding: 32px 20px 12px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--ink-faint);
+}
+
+.footer a {
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+@media (min-width: 720px) {
+  body {
+    padding-top: 24px;
+    padding-bottom: 48px;
+  }
+  .page {
+    border-top: 1px solid rgba(234, 231, 226, 0.08);
+    border-bottom: 1px solid rgba(234, 231, 226, 0.08);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  }
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <div class="topbar">
+      <span class="brand-mark">ODD NAIL</span>
+      <a class="handle" href="https://www.instagram.com/odd._.nail/">@odd._.nail</a>
+    </div>
+
+    <div class="hero-frame">
+      <img src="work-main.jpg" alt="오드네일 블랙 누드 스톤 연장 실제 시술 사진">
+    </div>
+
+    <h1 class="hero-title">오드네일</h1>
+    <p class="hero-sub">목포 상동에서 손톱 교정, 연장, 깔끔한 디자인 하고 있어요.<br>부담 없이 오셔서 손 모양에 맞게 받아 가세요.</p>
+
+    <div class="hero-meta">
+      <span>네이버 평점 <strong>5.0</strong> (131)</span>
+      <span>화요일 <strong>휴무</strong></span>
+      <span>마감 <strong>23:00</strong></span>
+    </div>
+
+    <div class="cta-row-3">
+      <a class="btn btn-primary btn-full" href="https://m.booking.naver.com/booking/13/bizes/996713">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+        네이버 예약
+      </a>
+      <a class="btn btn-ghost" href="https://pf.kakao.com/_EkeWG">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        카카오 채널
+      </a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/odd._.nail/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+        인스타그램
+      </a>
+    </div>
+  </header>
+
+  <nav class="jump-nav" aria-label="섹션 바로가기">
+    <a href="#menu">메뉴·가격</a>
+    <a href="#reviews">후기</a>
+    <a href="#hours">휴무·안내</a>
+    <a href="#location">오시는 길</a>
+  </nav>
+
+  <section id="menu" class="section">
+    <div class="section-head">
+      <h2 class="section-title">대표 시술 · 메뉴</h2>
+      <span class="section-note">공개 안내 기준</span>
+    </div>
+
+    <ul class="menu-list">
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">교정 연장</span>
+          <span class="menu-desc">휘거나 짧은 손톱도 자연스러운 모양으로 잡아 드려요</span>
+        </div>
+        <span class="menu-price ask">문의</span>
+      </li>
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">미니멀 디자인 · 스톤아트</span>
+          <span class="menu-desc">프렌치, 자석, 시럽처럼 오래 봐도 질리지 않는 디자인</span>
+        </div>
+        <span class="menu-price ask">문의</span>
+      </li>
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">손 젤 원컬러</span>
+          <span class="menu-desc">케어랑 결 정리까지 같이 들어간 기본 젤이에요</span>
+        </div>
+        <span class="menu-price">40,000원</span>
+      </li>
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">손톱 기본케어</span>
+          <span class="menu-desc">큐티클 정리하고 손톱 모양 깔끔하게 다듬어 드려요</span>
+        </div>
+        <span class="menu-price">25,000원</span>
+      </li>
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">자샵 젤 제거</span>
+          <span class="menu-desc">오드네일에서 하신 젤 제거</span>
+        </div>
+        <span class="menu-price">10,000원</span>
+      </li>
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">타샵 젤 제거</span>
+          <span class="menu-desc">다른 샵에서 하신 젤 제거</span>
+        </div>
+        <span class="menu-price">20,000원</span>
+      </li>
+    </ul>
+
+    <div class="sub-box">
+      손톱 상태나 길이에 따라 금액이 조금 달라질 수 있어요. 원하시는 사진 있으시면 예약 전에 카톡이나 DM으로 먼저 보여 주세요.
+    </div>
+
+    <div class="gallery-grid" aria-label="실제 시술 사진">
+      <figure class="gallery-card">
+        <img src="work-detail.jpg" alt="오드네일 스톤아트 및 라인 디테일 시술">
+        <figcaption>스톤 · 라인</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="work-ext.jpg" alt="오드네일 클리어 젤 연장 시술">
+        <figcaption>클리어 연장</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="hero.jpg" alt="오드네일 화이트 딥 프렌치 연장 시술">
+        <figcaption>딥 프렌치</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="reviews" class="section">
+    <div class="section-head">
+      <h2 class="section-title">손님들의 실제 후기</h2>
+      <span class="section-note">2026.12 집계 기준</span>
+    </div>
+
+    <div class="rating-summary">
+      <div class="rating-score">5.0</div>
+      <div class="rating-detail">
+        <strong>네이버 플레이스 리뷰 131건</strong>
+        시술이 꼼꼼해요 94명 · 유지력이 좋아요 62명
+      </div>
+    </div>
+
+    <div class="quote-list">
+      <article class="quote-card">
+        <div class="quote-top">
+          <span class="quote-author">션95</span>
+          <span class="quote-badge">★ 5.0 · 3번째 방문</span>
+        </div>
+        <p class="quote-text">제가 쉐입 예쁘게 잡기 어려운 손톱(스키점프, 옆으로 퍼지면서 자라는 손톱)인데 갈 때마다 항상 꼼꼼하게 손톱 교정해주시면서 예쁘게 쉐입 잡아주셔요♡ 1인샵이라 편안한 분위기로 네일받을 수 있어서 좋아요! 네일샵 유목 생활하다가 여기 정착했어요☺️</p>
+        <div class="quote-meta">2026.12.28 · 네이버 결제내역 인증</div>
+      </article>
+
+      <article class="quote-card">
+        <div class="quote-top">
+          <span class="quote-author">s2ooy</span>
+          <span class="quote-badge">★ 5.0 · 5번째 방문</span>
+        </div>
+        <p class="quote-text">제가 1년째 다니는곳이에요 정말 유지력도 오래가고 쌤이 너무 예쁘게 잘해주셔욤 손 볼때마다 예뻐서 웃음이 절로 나와영 저 타지로 이사가도 오드네일만 다닐예정입니당💕💕</p>
+        <div class="quote-meta">2026.11.14 · 네이버 예약 인증</div>
+      </article>
+
+      <article class="quote-card">
+        <div class="quote-top">
+          <span class="quote-author">우응애</span>
+          <span class="quote-badge">★ 5.0 · 첫 방문</span>
+        </div>
+        <p class="quote-text">젤네일 받았는데 실력이 정말 좋으세요!! 손톱 모양도 예쁘게 잡아주시고 디테일 하나하나 꼼꼼하게 해주셔서 너무 만족스러워요! 결과물도 너무 예쁘고 마음에 들어서 다음에도 또 방문하고 싶어요</p>
+        <div class="quote-meta">2026.10.25 · 네이버 예약 인증</div>
+      </article>
+
+      <article class="quote-card">
+        <div class="quote-top">
+          <span class="quote-author">gmltn0817</span>
+          <span class="quote-badge">★ 5.0 · 첫 방문</span>
+        </div>
+        <p class="quote-text">첫 방문이였는데 갖고 간 스타일대로 해주셔서 너무 맘에 들어용💕 다른 곳에서 망해서 속상했는데 맘에 들게 해주셔서 덕분에 화가 사루룩 다 풀렸어용 감사합니다 또 방문할게용!</p>
+        <div class="quote-meta">2026.11.04 · 네이버 결제내역 인증</div>
+      </article>
+    </div>
+
+    <p class="review-source">
+      네이버 플레이스 방문자 실제 후기 중 일부를 그대로 발췌했습니다.
+    </p>
+    <a class="link-line" href="https://m.place.naver.com/nailshop/1224838514/review/visitor">네이버 플레이스에서 전체 후기 보기 →</a>
+  </section>
+
+  <section id="hours" class="section">
+    <div class="section-head">
+      <h2 class="section-title">영업시간 · 휴무 · 소식</h2>
+      <span class="section-note">2026년 12월 기준</span>
+    </div>
+
+    <div class="cal-box" aria-label="오드네일 영업 달력">
+      <div class="cal-head">
+        <span class="cal-month" id="calMonthLabel">2026년 12월</span>
+        <div class="cal-nav">
+          <button type="button" id="calPrev" aria-label="이전 달">‹</button>
+          <button type="button" id="calNext" aria-label="다음 달">›</button>
+        </div>
+      </div>
+      <div class="cal-legend">
+        <span><i class="cal-dot weekday"></i>평일(월·수·목·금) 13:00–23:00</span>
+        <span><i class="cal-dot weekend"></i>주말 12:00–23:00</span>
+        <span><i class="cal-dot closed"></i>화요일 휴무</span>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+
+    <div class="info-table">
+      <div class="info-row">
+        <span class="info-key">영업시간</span>
+        <span class="info-val">월 · 수 · 목 · 금 13:00 – 23:00<br>토 · 일 12:00 – 23:00<br><span style="color:var(--burgundy-hi);font-size:13px;">안내된 시간 초과 시 심야 추가 금액 발생 (사전 문의)</span></span>
+      </div>
+      <div class="info-row">
+        <span class="info-key">정기휴무</span>
+        <span class="info-val"><span class="closed-tag">매주 화요일</span></span>
+      </div>
+      <div class="info-row">
+        <span class="info-key">예약 확정</span>
+        <span class="info-val">예약 신청 후 예약금 입금 확인 시 확정</span>
+      </div>
+      <div class="info-row">
+        <span class="info-key">편의시설</span>
+        <span class="info-val">1인 샵 · 간편결제 · <span style="color:var(--burgundy-hi);">주차 어려움</span></span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <h3 class="event-title">이번 달 안내 · 빈 시간 확인</h3>
+      <p class="event-body">
+        이달의 아트랑 예약 가능한 시간은 인스타 스토리(@odd._.nail)랑 네이버 예약에 먼저 올려 둘게요. 원하시는 날 있으면 편하게 연락 주세요.
+      </p>
+    </div>
+  </section>
+
+  <section id="location" class="section">
+    <div class="section-head">
+      <h2 class="section-title">찾아오시는 길</h2>
+      <span class="section-note">목포 상동</span>
+    </div>
+
+    <div class="addr-box">
+      <p class="addr-main" style="user-select:text;-webkit-user-select:text;">전남 목포시 백년대로 314, 2층 (상동 888-7)</p>
+      <p class="addr-tip">
+        김밥나라 위 2층 (아로임뷰티 내)<br>
+        목포 동신대학교 한방병원 건너편 · KB국민은행 옆 건물<br>
+        <span style="color:var(--burgundy-hi);">매장 앞 주차가 어렵습니다. 인근 주차장 또는 대중교통 이용을 권장해 드려요.</span><br>
+        <span style="color:var(--ink-faint);font-size:12px;">주소를 길게 눌러 복사하실 수 있어요.</span>
+      </p>
+    </div>
+
+    <div class="map-btns">
+      <a class="btn btn-primary" href="https://map.naver.com/p/entry/place/1224838514">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        네이버 지도
+      </a>
+      <a class="btn btn-ghost" href="https://map.kakao.com/link/map/오드네일,34.80421,126.42194">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        카카오맵
+      </a>
+    </div>
+    <div class="util-btns">
+      <a class="btn btn-ghost" href="https://pf.kakao.com/_EkeWG">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        카카오 채널
+      </a>
+      <a class="btn btn-ghost" href="tel:050713928809">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        전화 문의
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p style="margin:0 0 6px;">ODD NAIL · <a href="https://www.instagram.com/odd._.nail/">@odd._.nail</a></p>
+    <p style="margin:0;">전남 목포시 백년대로 314, 2층 · 0507-1392-8809</p>
+  </footer>
+
+</main>
+<script>
+(function () {
+  var viewYear = 2026;
+  var viewMonth = 11; // 0-indexed -> December
+  var todayY = 2026, todayM = 11, todayD = 29;
+  var dows = ["일", "월", "화", "수", "목", "금", "토"];
+
+  var grid = document.getElementById("calGrid");
+  var label = document.getElementById("calMonthLabel");
+
+  function render() {
+    label.textContent = viewYear + "년 " + (viewMonth + 1) + "월";
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+
+    for (var i = 0; i < 7; i++) {
+      var dh = document.createElement("div");
+      dh.className = "cal-dow" + (i === 2 ? " tue" : (i === 0 || i === 6 ? " wk" : ""));
+      dh.textContent = dows[i];
+      grid.appendChild(dh);
+    }
+
+    var firstDay = new Date(viewYear, viewMonth, 1).getDay();
+    var lastDate = new Date(viewYear, viewMonth + 1, 0).getDate();
+
+    for (var e = 0; e < firstDay; e++) {
+      var empty = document.createElement("div");
+      empty.className = "cal-cell empty";
+      grid.appendChild(empty);
+    }
+
+    for (var d = 1; d <= lastDate; d++) {
+      var dow = new Date(viewYear, viewMonth, d).getDay();
+      var cell = document.createElement("div");
+      var cls = "cal-cell";
+      var tag = "";
+
+      if (dow === 2) {
+        cls += " closed";
+        tag = "휴무";
+      } else if (dow === 0 || dow === 6) {
+        cls += " weekend";
+        tag = "12:00";
+      }
+      if (viewYear === todayY && viewMonth === todayM && d === todayD) {
+        cls += " today";
+      }
+
+      cell.className = cls;
+
+      var num = document.createElement("span");
+      num.className = "cal-num";
+      num.textContent = String(d);
+      cell.appendChild(num);
+
+      if (tag) {
+        var tg = document.createElement("span");
+        tg.className = "cal-tag";
+        tg.textContent = tag;
+        cell.appendChild(tg);
+      }
+
+      grid.appendChild(cell);
+    }
+  }
+
+  document.getElementById("calPrev").addEventListener("click", function () {
+    viewMonth -= 1;
+    if (viewMonth < 0) { viewMonth = 11; viewYear -= 1; }
+    render();
+  });
+
+  document.getElementById("calNext").addEventListener("click", function () {
+    viewMonth += 1;
+    if (viewMonth > 11) { viewMonth = 0; viewYear += 1; }
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
