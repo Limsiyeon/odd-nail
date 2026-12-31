@@ -775,7 +775,7 @@ body {
   <section id="menu" class="section">
     <div class="section-head">
       <h2 class="section-title">대표 시술 · 메뉴</h2>
-      <span class="section-note">공개 안내 기준</span>
+      <span class="section-note">10손 · 현금가 기준</span>
     </div>
 
     <ul class="menu-list">
@@ -789,14 +789,21 @@ body {
       <li class="menu-item">
         <div>
           <span class="menu-name">미니멀 디자인 · 스톤아트</span>
-          <span class="menu-desc">프렌치, 자석, 시럽처럼 오래 봐도 질리지 않는 디자인</span>
+          <span class="menu-desc">자석, 시럽, 포인트 아트처럼 오래 봐도 질리지 않는 디자인</span>
         </div>
         <span class="menu-price ask">문의</span>
       </li>
       <li class="menu-item">
         <div>
-          <span class="menu-name">손 젤 원컬러</span>
-          <span class="menu-desc">케어랑 결 정리까지 같이 들어간 기본 젤이에요</span>
+          <span class="menu-name">프렌치</span>
+          <span class="menu-desc">10손 기준 · 손 모양에 맞춘 깔끔한 라인</span>
+        </div>
+        <span class="menu-price">60,000원</span>
+      </li>
+      <li class="menu-item">
+        <div>
+          <span class="menu-name">손 젤 원컬러 (기본컬러)</span>
+          <span class="menu-desc">10손 기준 · 케어랑 결 정리까지 들어간 기본 젤이에요</span>
         </div>
         <span class="menu-price">40,000원</span>
       </li>
@@ -824,7 +831,9 @@ body {
     </ul>
 
     <div class="sub-box">
-      손톱 상태나 길이에 따라 금액이 조금 달라질 수 있어요. 원하시는 사진 있으시면 예약 전에 카톡이나 DM으로 먼저 보여 주세요.
+      안내 금액은 <strong style="color:var(--ink);">10손 · 현금가 기준</strong>이에요.<br>
+      <strong style="color:var(--ink);">2027년 1월부터</strong> 자연네일 포함 총 길이 2cm 이상 +5,000원 / 2.5cm 이상 +10,000원 추가 금액이 발생해요.<br>
+      손톱 상태나 디자인에 따라 금액이 조금 달라질 수 있어요. 원하시는 사진 있으시면 예약 전에 카톡이나 DM으로 먼저 보여 주세요.
     </div>
 
     <div class="gallery-grid" aria-label="실제 시술 사진">
@@ -904,12 +913,12 @@ body {
   <section id="hours" class="section">
     <div class="section-head">
       <h2 class="section-title">영업시간 · 휴무 · 소식</h2>
-      <span class="section-note">2026년 12월 기준</span>
+      <span class="section-note">2027년 1월 기준</span>
     </div>
 
     <div class="cal-box" aria-label="오드네일 영업 달력">
       <div class="cal-head">
-        <span class="cal-month" id="calMonthLabel">2026년 12월</span>
+        <span class="cal-month" id="calMonthLabel">2027년 1월</span>
         <div class="cal-nav">
           <button type="button" id="calPrev" aria-label="이전 달">‹</button>
           <button type="button" id="calNext" aria-label="다음 달">›</button>
@@ -943,9 +952,14 @@ body {
     </div>
 
     <div class="event-card">
-      <h3 class="event-title">연말 휴무 · 이번 달 안내</h3>
-      <p class="event-body">
-        12월 31일(목) ~ 1월 1일(금)은 연말 휴무예요. 이달의 아트랑 예약 가능한 시간은 인스타 스토리(@odd._.nail)랑 네이버 예약에 먼저 올려 둘게요. 원하시는 날 있으면 편하게 연락 주세요.
+      <h3 class="event-title">2027년 1월 변경 안내 · 연말 휴무</h3>
+      <p class="event-body" style="margin-bottom:10px;">
+        12월 31일(목) ~ 1월 1일(금)은 연말·신정 휴무예요. 1월 2일(토) 12시부터 정상 영업해요.
+      </p>
+      <p class="event-body" style="font-size:13.5px;line-height:1.7;">
+        ① <strong>길이 추가금</strong>: 자연네일 포함 총 길이 2cm 이상 +5,000원 / 2.5cm 이상 +10,000원 (10손 기준) — 구조적 두께감을 잡는 시술이 추가되고 시간도 더 소요돼요.<br>
+        ② <strong>현금가 기준</strong>: 모든 안내 금액은 현금가 기준이에요.<br>
+        ③ <strong>교정 시술 사전 예약 필수</strong>: 퍼지는 손톱, 스키점프 손톱, 독수리 손톱은 사전 교정네일 예약 없이는 더 예쁜 모양으로 잡기 어려울 수 있어요.
       </p>
     </div>
   </section>
@@ -996,9 +1010,9 @@ body {
 </main>
 <script>
 (function () {
-  var viewYear = 2026;
-  var viewMonth = 11; // 0-indexed -> December
-  var todayY = 2026, todayM = 11, todayD = 30;
+  var viewYear = 2027;
+  var viewMonth = 0; // 0-indexed -> January 2027
+  var todayY = 2026, todayM = 11, todayD = 31;
   var specialClosed = {
     "2026-12-25": "휴무",
     "2026-12-26": "휴무",
